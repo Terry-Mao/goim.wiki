@@ -1,16 +1,16 @@
-# goim architecture 架构说明
+# goim architecture 
 
 
-### 1. goim original  architecture  架构设计
+### 1. goim original  architecture   
 
  ![original architecture](https://github.com/tsingson/goim/blob/master/docs/goim-architecture-0.png)
 
-### 2. more detail 架构细节(内部组件)
+### 2. more detail ( logic unit and interface )
 
  ![architecture degail ( original )](https://github.com/tsingson/goim/blob/master/docs/goim-architecture-1.png)
 
 
-### 3. goim Customization for your need 自行定制扩展
+### 3. goim Customization for your need  
 
 ![architecture degail ( original )](https://github.com/tsingson/goim/blob/master/docs/goim-architecture-2.png)
 
