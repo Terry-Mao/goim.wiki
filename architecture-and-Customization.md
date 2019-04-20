@@ -2,6 +2,10 @@
 
 
 ### 1. goim original  architecture   
+ original picture here
+![original architecture](https://raw.githubusercontent.com/Terry-Mao/goim/master/docs/arch.png)
+
+i redraw here for register/discovery detail
 
  ![original architecture](https://github.com/tsingson/goim/blob/master/docs/goim-architecture-0.png)
 
