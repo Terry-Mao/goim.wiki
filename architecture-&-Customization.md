@@ -1,7 +1,7 @@
-# goim architecture ( original design ) 架构说明
+# goim architecture 架构说明
 
 
-### 1. goim original design architecture 原始架构设计
+### 1. goim original  architecture  架构设计
 
  ![original architecture](https://github.com/tsingson/goim/blob/master/docs/goim-architecture-0.png)
 
