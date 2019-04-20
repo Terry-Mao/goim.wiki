@@ -5,7 +5,7 @@
 
  ![original architecture](https://github.com/tsingson/goim/blob/master/docs/goim-architecture-0.png)
 
-### 2. more detail 架构细节(内部组件)
+### 2. more detail 架构细节(内部逻辑组件)
 
  ![architecture degail ( original )](https://github.com/tsingson/goim/blob/master/docs/goim-architecture-1.png)
 
@@ -14,7 +14,7 @@
 
 ![architecture degail ( original )](https://github.com/tsingson/goim/blob/master/docs/goim-architecture-2.png)
 
-### 4. code structure  代码结构
+ 
 
 
 
